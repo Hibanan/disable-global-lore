@@ -1,0 +1,14 @@
+{
+    "display_name": "Disable Global Lore",
+    "loading_order": 50,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "",
+    "author": "Hibanan",
+    "version": "1.0.0",
+    "homePage": "https://github.com/Hibanan/disable-global-lore",
+    "hooks": {
+        "activate": "init"
+    }
+}
